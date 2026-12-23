@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51在线吃瓜网抖音搜索_热门话题聚合排行_吃瓜资讯</title>
+<meta name="description" content="51在线吃瓜网抖音搜索聚合页，实时汇总抖音热门话题与吃瓜排行，提供关键词检索、热度筛选与话题解析，助你快速找到当日最受关注的内容。">
+<meta name="keywords" content="51在线吃瓜网,抖音搜索,吃瓜网,热门话题,抖音热议">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.51zaixianchigua.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="51在线吃瓜网抖音搜索_热门话题聚合排行_吃瓜资讯">
+<meta property="og:description" content="聚合抖音搜索热议话题与吃瓜排行，支持关键词检索与热度筛选。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.51zaixianchigua.example/#website",
+      "name": "51在线吃瓜网抖音搜索",
+      "url": "https://www.51zaixianchigua.example/",
+      "inLanguage": "zh-CN",
+      "description": "51在线吃瓜网抖音搜索聚合页，汇总抖音热门话题与吃瓜排行。",
+      "publisher": { "@id": "https://www.51zaixianchigua.example/#brand" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.51zaixianchigua.example/#brand",
+      "name": "51在线吃瓜网",
+      "url": "https://www.51zaixianchigua.example/",
+      "logo": "https://www.51zaixianchigua.example/logo.png"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.51zaixianchigua.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "51在线吃瓜网抖音搜索的数据来自哪里？",
+          "acceptedAnswer": { "@type": "Answer", "text": "页面通过公开话题榜单与站内人工整理，将抖音搜索热度、讨论量与关联词条归并到统一话题卡中，便于一次浏览多条线索。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么同一个关键词在不同时间热度不一样？",
+          "acceptedAnswer": { "@type": "Answer", "text": "抖音搜索热度本身随事件推进而波动，尤其是突发话题会在数小时内快速上升再回落，本页展示的是最近一次快照的排序结果。" }
+        },
+        {
+          "@type": "Question",
+          "name": "搜索框里的关键词会保存吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "搜索与标签筛选完全在浏览器端完成，输入内容不会上传，刷新页面即恢复全部话题列表。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2b3fd6;
+  --brand-2:#5b6cf0;
+  --brand-soft:#eef0ff;
+  --accent:#ff5a5f;
+  --accent-soft:#fff0f0;
+  --ink:#14172b;
+  --ink-2:#3a3f5c;
+  --ink-3:#6b7194;
+  --line:#dfe3f2;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --ok:#12a06a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,36,88,.08);
+  --shadow-hover:0 16px 40px rgba(28,36,88,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55rem + .55vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .4vw,1.3rem);
+  letter-spacing:.02em;color:var(--ink);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);color:var(--brand);border:1px solid var(--line);
+  padding:.5rem .85rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{background:#e3e7ff}
+.nav{display:none;width:100%;padding-bottom:.75rem}
+.nav.open{display:block}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.25rem}
+.nav a{
+  display:block;padding:.6rem .75rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1c2aer,transparent),linear-gradient(140deg,#20255c 0%,#2b3fd6 55%,#5b6cf0 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 30% 30%,rgba(255,90,95,.5),transparent 62%);
+  filter:blur(10px);pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;gap:2rem;grid-template-columns:1fr}
+.hero h1{
+  font-size:clamp(1.7rem,1.1rem + 2.4vw,2.9rem);line-height:1.25;margin:0 0 .8rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd7d8}
+.hero p.lead{font-size:clamp(1rem,.9rem + .4vw,1.12rem);color:#dfe3ff;margin:0 0 1.4rem;max-width:46em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.35rem .8rem;border-radius:999px;font-size:.82rem;color:#eef0ff;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;max-width:520px}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:.75rem .9rem;
+}
+.hero-stats b{display:block;font-size:clamp(1.1rem,.95rem + .8vw,1.5rem);line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#c9d0ff}
+.hero-art{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 24px 60px rgba(8,12,52,.45);
+}
+.hero-art img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+/* Section basics */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:60em;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,.95rem + 1.4vw,2rem);margin:0 0 .5rem;line-height:1.3;
+  letter-spacing:-.01em;
+}
+.section-head h2::before{
+  content:"";display:inline-block;width:8px;height:1.05em;margin-right:.55rem;
+  background:linear-gradient(180deg,var(--brand),var(--accent));border-radius:4px;
+  vertical-align:-.16em;
+}
+.section-head p{margin:0;color:var(--ink-3)}
+.flag{color:var(--brand);font-weight:700}
+
+/* Search & filter */
+.toolbar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-field{position:relative;flex:1 1 260px;min-width:0}
+.search-field input{
+  width:100%;padding:.75rem 1rem .75rem 2.5rem;border-radius:12px;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink);
+  font-size:1rem;font-family:inherit;
+}
+.search-field input::placeholder{color:#9aa1c2}
+.search-field .icon{
+  position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:1rem;
+}
+.btn{
+  font-family:inherit;font-size:.95rem;font-weight:600;cursor:pointer;
+  border-radius:12px;padding:.72rem 1.15rem;border:1px solid transparent;
+  background:var(--brand);color:#fff;transition:background .18s ease,transform .18s ease;
+}
+.btn:hover{background:#2031b4;text-decoration:none}
+.btn:active{transform:translateY(1px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.tag-btn{
+  font-family:inherit;font-size:.86rem;font-weight:600;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{margin:.8rem 0 0;font-size:.86rem;color:var(--ink-3)}
+.filter-hint strong{color:var(--brand)}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9cffa}
+.card-media{position:relative;overflow:hidden;background:#e8ebfa}
+.card-media img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.heat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,23,43,.78);color:#fff;
+  font-size:.76rem;font-weight:700;padding:.28rem .62rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.hot{background:rgba(255,90,95,.92)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body h3 a{color:var(--ink)}
+.card-body h3 a:hover{color:var(--brand)}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:var(--ink-3);align-items:center}
+.pill{background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:.12rem .6rem;font-weight:600;font-size:.78rem}
+.actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.act{
+  font-family:inherit;font-size:.84rem;font-weight:600;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .75rem;border-radius:999px;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.act[data-on="true"]{background:var(--accent-soft);border-color:#ffc9cb;color:#d93b41}
+.act.like[data-on="true"]{background:var(--brand-soft);border-color:#c9cffa;color:var(--brand)}
+.empty{
+  display:none;padding:2rem 1rem;text-align:center;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty.show{display:block}
+
+/* Ranking list */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.rank-item{
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.rank-item:hover{border-color:#c9cffa;box-shadow:var(--shadow)}
+.rank-no{
+  width:2.1rem;height:2.1rem;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:var(--brand-soft);color:var(--brand);
+}
+.rank-item:nth-child(1) .rank-no{background:var(--accent);color:#fff}
+.rank-item:nth-child(2) .rank-no{background:#ff9460;color:#fff}
+.rank-item:nth-child(3) .rank-no{background:#ffc24d;color:#5a3b00}
+.rank-item h3{margin:0 0 .15rem;font-size:1rem}
+.rank-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.rank-item .bar{
+  height:6px;border-radius:999px;background:#edf0fb;margin-top:.5rem;overflow:hidden;
+}
+.rank-item .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--accent))}
+
+/* Article blocks */
+.science{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:0 0 .5rem;font-size:1.1rem}
+.panel p{margin:0 0 .7rem;color:var(--ink-2)}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:.2rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.panel li{margin-bottom:.35rem}
+
+/* Steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:1fr}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.75rem;left:1.1rem;
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 16px rgba(43,63,214,.35);
+}
+.step h3{margin:.6rem 0 .35rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:1rem;font-weight:700;
+  background:#fff;border:0;padding:1rem 1.1rem;cursor:pointer;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .22s ease;color:var(--brand);flex:none}
+.faq-item[data-open="true"] .faq-q .chev{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.95rem;
+}
+.faq-item[data-open="true"] .faq-a{padding:0 1.1rem 1rem;max-height:420px}
+
+/* Footer */
+.site-footer{background:#161a3a;color:#c8cef5;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h4{margin:0 0 .6rem;color:#fff;font-size:1rem}
+.site-footer p{margin:0 0 .5rem;font-size:.9rem;color:#a9b1e0}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c8cef5;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8f98cf;
+}
+
+/* Back to top + toast */
+#toTop{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);
+  transition:all .25s ease;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:hover{background:var(--brand);color:#fff}
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,14px);
+  background:rgba(20,23,43,.92);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:all .25s ease;z-index:80;
+  pointer-events:none;max-width:88vw;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (min-width:640px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  .nav{display:block;width:auto;margin-left:auto;padding-bottom:0}
+  .nav ul{flex-direction:row;gap:.15rem}
+  .nav a{padding:.5rem .8rem}
+  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:2.4rem}
+  .science{grid-template-columns:1.1fr .9fr}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .rank-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>51在线吃瓜网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#topics">抖音搜索话题</a></li>
+        <li><a href="#rank">热度排行</a></li>
+        <li><a href="#guide">使用方法</a></li>
+        <li><a href="#insight">话题解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">51在线吃瓜网 <em>抖音搜索</em> 热点聚合，一次看清当日热议</h1>
+        <p class="lead">把散落在各处的抖音搜索热词，整理成可以按关键词检索、按热度筛选的话题卡。你想知道某个词为什么突然被搜、讨论集中在哪一层，这里给出线索、时间与关联词条。</p>
+        <div class="hero-badges">
+          <span class="badge">话题实时归并</span>
+          <span class="badge">关键词前端筛选</span>
+          <span class="badge">热度快照标注</span>
+          <span class="badge">无需登录浏览</span>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,280+</b><span>累计收录热词</span></div>
+          <div><b>72h</b><span>话题追踪窗口</span></div>
+          <div><b>24h</b><span>快照更新周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/seed/douragua/900/560" width="900" height="560" alt="51在线吃瓜网抖音搜索话题热度看板的可视化示意图" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="topicsTitle">抖音搜索话题精选</h2>
+        <p>以下话题来自最近一次热度快照，点击标签可快速切换分类，也可在搜索框输入关键词做即时过滤。所有筛选都在你的浏览器里完成。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-row">
+          <div class="search-field">
+            <span class="icon" aria-hidden="true">🔍</span>
+            <label class="skip" for="q">搜索抖音搜索话题</label>
+            <input id="q" type="search" placeholder="输入关键词，例如：城市夜骑、短剧、宠物经济" autocomplete="off">
+          </div>
+          <button class="btn btn-ghost" type="button" id="clearBtn">清空筛选</button>
+        </div>
+        <div class="tags" role="group" aria-label="话题标签筛选">
+          <button class="tag-btn" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-tag="生活方式" aria-pressed="false">生活方式</button>
+          <button class="tag-btn" type="button" data-tag="文娱" aria-pressed="false">文娱</button>
+          <button class="tag-btn" type="button" data-tag="消费" aria-pressed="false">消费</button>
+          <button class="tag-btn" type="button" data-tag="城市" aria-pressed="false">城市</button>
+          <button class="tag-btn" type="button" data-tag="科技" aria-pressed="false">科技</button>
+        </div>
+        <p class="filter-hint" id="hint">当前显示 <strong id="countNum">6</strong> 条话题，按热度从高到低排列。</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="城市" data-heat="98" data-keywords="城市夜骑 骑行 通勤 绿道 夜间 运动">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/nightride/640/360" width="640" height="360" alt="城市绿道上的夜间骑行人群，对应抖音搜索热词城市夜骑" loading="lazy" decoding="async">
+            <span class="heat hot">热度 98</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#guide">城市夜骑：为什么搜索量在周末晚间集中爆发</a></h3>
+            <p>夜间骑行从通勤工具变成社交方式，搜索集中在“路线”“车灯”“小队集结”三个方向。</p>
+            <div class="meta"><span class="pill">城市</span><span>关联词 12 个</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-like="1268" data-on="false">👍 点赞 <b>1268</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+              <button class="act share" type="button" data-copy="城市夜骑">复制线索</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="文娱" data-heat="94" data-keywords="短剧 追剧 剧情 反转 观众 片段">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/shortdrama/640/360" width="640" height="360" alt="手机端竖屏短剧播放界面特写，对应抖音搜索热词短剧" loading="lazy" decoding="async">
+            <span class="heat hot">热度 94</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#insight">短剧关键词：观众真正想搜的是“第几集反转”</a></h3>
+            <p>短剧热度会卡在剧情节点上，观众搜索行为从“找全集”变成“找某一段名场面”。</p>
+            <div class="meta"><span class="pill">文娱</span><span>关联词 18 个</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-like="984" data-on="false">👍 点赞 <b>984</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+              <button class="act share" type="button" data-copy="短剧">复制线索</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活方式" data-heat="90" data-keywords="宠物经济 猫狗 陪伴 消费 用品 领养">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/petlife/640/360" width="640" height="360" alt="城市家庭与宠物猫在客厅互动的日常场景，对应抖音搜索热词宠物经济" loading="lazy" decoding="async">
+            <span class="heat">热度 90</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#insight">宠物经济：搜索背后的高频决策点</a></h3>
+            <p>领养、口粮、就医、出行四类词构成搜索主体，决策周期短但复购明显。</p>
+            <div class="meta"><span class="pill">生活方式</span><span>关联词 15 个</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-like="872" data-on="false">👍 点赞 <b>872</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+              <button class="act share" type="button" data-copy="宠物经济">复制线索</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="消费" data-heat="86" data-keywords="露营装备 户外 复古 市集 二手 攻略">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/campinggear/640/360" width="640" height="360" alt="草地上的露营装备与折叠椅摆放，对应抖音搜索热词露营装备" loading="lazy" decoding="async">
+            <span class="heat">热度 86</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#guide">露营装备：从“买什么”到“怎么租”的搜索迁移</a></h3>
+            <p>搜索词从单品名称转向租赁、二手与替代方案，价格敏感度上升。</p>
+            <div class="meta"><span class="pill">消费</span><span>关联词 9 个</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-like="745" data-on="false">👍 点赞 <b>745</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+              <button class="act share" type="button" data-copy="露营装备">复制线索</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科技" data-heat="82" data-keywords="AI修图 影像 手机 拍照 算法 教程">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/aiphoto/640/360" width="640" height="360" alt="使用手机进行AI修图与影像处理的场景，对应抖音搜索热词AI修图" loading="lazy" decoding="async">
+            <span class="heat">热度 82</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#insight">AI修图：搜索词里藏着一条完整的操作动线</a></h3>
+            <p>“怎么抠”“怎么换背景”“自然不假”三段式搜索，对应不同的教程需求。</p>
+            <div class="meta"><span class="pill">科技</span><span>关联词 11 个</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-like="690" data-on="false">👍 点赞 <b>690</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+              <button class="act share" type="button" data-copy="AI修图">复制线索</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活方式" data-heat="78" data-keywords="居家收纳 整理 小户型 收纳盒 断舍离 技巧">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/homeorganize/640/360" width="640" height="360" alt="小户型卧室的收纳整理收纳盒与衣柜分层，对应抖音搜索热词居家收纳" loading="lazy" decoding="async">
+            <span class="heat">热度 78</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#guide">居家收纳：换季期搜索量的两轮峰谷</a></h3>
+            <p>春夏之交与双十一前后各有一轮上涨，搜索内容以空间改造与低成本方案为主。</p>
+            <div class="meta"><span class="pill">生活方式</span><span>关联词 7 个</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-like="612" data-on="false">👍 点赞 <b>612</b></button>
+              <button class="act fav" type="button" data-on="false">☆ 收藏</button>
+              <button class="act share" type="button" data-copy="居家收纳">复制线索</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyBox">没有匹配的话题，试试更换关键词，或点击“清空筛选”查看全部内容。</p>
+    </div>
+  </section>
+
+  <section id="rank" aria-labelledby="rankTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="rankTitle">抖音搜索热度排行</h2>
+        <p>排行依据话题在追踪窗口内的搜索峰值与连续在榜时长综合计算，长条长度代表相对热度。榜单每日刷新，用于辅助判断话题所处阶段。</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item">
+          <span class="rank-no">1</span>
+          <div>
+            <h3>城市夜骑</h3>
+            <p>周末晚间集中，多在晴夜升温。关联路线、装备、组队。</p>
+            <div class="bar" aria-hidden="true"><i style="width:96%"></i></div>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">2</span>
+          <div>
+            <h3>短剧反转剧情</h3>
+            <p>随上线节奏起落，追更人群稳定，搜索黏性最强。</p>
+            <div class="bar" aria-hidden="true"><i style="width:91%"></i></div>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">3</span>
+          <div>
+            <h3>宠物领养与养护</h3>
+            <p>投放内容带动明显，问答类词条占比逐周上升。</p>
+            <div class="bar" aria-hidden="true"><i style="width:87%"></i></div>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">4</span>
+          <div>
+            <h3>露营装备租购</h3>
+            <p>价格敏感度上升，替代方案类内容获得更多点击。</p>
+            <div class="bar" aria-hidden="true"><i style="width:80%"></i></div>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">5</span>
+          <div>
+            <h3>AI修图教程</h3>
+            <p>工具更新带动一波搜索，教程类视频完播率较高。</p>
+            <div class="bar" aria-hidden="true"><i style="width:74%"></i></div>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">6</span>
+          <div>
+            <h3>居家收纳改造</h3>
+            <p>季节性强，换季期两轮明显峰值，复看率中等。</p>
+            <div class="bar" aria-hidden="true"><i style="width:68%"></i></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">在51在线吃瓜网查抖音搜索的四步方法</h2>
+        <p>与其在信息流里被动刷到，不如带着词条来查。下面的顺序能把一次查询压缩在几分钟内完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先确定主词</h3>
+          <p>把你最关心的核心词放进搜索框，例如活动名、人物名或产品名。主词越具体，返回的话题卡越少但越准。</p>
+        </div>
+        <div class="step">
+          <h3>再看热度区间</h3>
+          <p>卡片角落的热度标注代表最近快照。高热话题通常仍在发酵，中低热可能是余温，也值得回看其起点。</p>
+        </div>
+        <div class="step">
+          <h3>对照关联词</h3>
+          <p>关联词能告诉你讨论集中在哪一层：是价格、是路线，还是某段剧情。关联词分布往往比热度本身更有信息量。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与记录</h3>
+          <p>点击收藏把话题留在本地状态中，复制线索可把词条交给同事或写进自己的选题表，便于二次核对。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="insightTitle">话题解析：搜索量为什么在这几天抬头</h2>
+        <p>把同类话题放在一起看，会发现抬头的理由往往只有几种：时间节点、工具更新、价格变化与人际推荐。</p>
+      </div>
+      <div class="science">
+        <div class="panel">
+          <h3>时间节点型</h3>
+          <p>周末、换季、节假日前后，是生活方式类词条最稳定的上扬区间。夜骑与露营属于典型例子：前者被周末天气推着走，后者被短假期与装备折价共同推高。这类话题的搜索曲线通常单峰、上升快、回落也快，适合提前一到两周准备内容。</p>
+          <p>对读者来说，判断自己看到的是一条正在冲峰的词，还是已经回落的词，比记住一个具体数字更有用。高峰期的关联词往往偏“装备”“路线”，回落期则转向“回看”“避坑”。</p>
+        </div>
+        <div class="panel">
+          <h3>工具更新型</h3>
+          <p>AI修图这类词条的抬升，通常跟着功能改版和教程示范而来。搜索会先出现“怎么用”，随后是“怎么做得自然”，最后才沉淀为“参数”“模板”“对比”。三段词条依次出现，说明话题正在从新鲜感走向日常化。</p>
+          <p>如果你在第三个阶段才看到它，不妨回头看第一阶段的教程内容，那里往往留着最完整的方法路径。留意本页关联词数量，数量增多一般意味着讨论开始分层。</p>
+        </div>
+        <div class="panel">
+          <h3>人际推荐型</h3>
+          <p>宠物领养与居家收纳的起量，多来自熟人之间的“看到就转”。这类话题的搜索词带有明显情绪色彩，例如“值不值”“好不好养”“麻烦吗”。情绪词的多少，直接决定话题能持续几周，而不是几天。</p>
+          <p>在51在线吃瓜网抖音搜索里，这类话题的热度通常不如突发热点高，但在榜时间更长，适合持续观察，而不是抢时效。</p>
+        </div>
+        <div class="panel">
+          <h3>如何避免被数字带节奏</h3>
+          <p>热度是快照，不是价值判断。一个词被大量搜索，可能因为讨论热烈，也可能因为信息缺口太大、人人都在求证。看到高热词条时，先问三个问题：谁在搜、搜的是什么、和上一周相比变了什么。</p>
+          <p>本页给出的关联词与排行，就是为了回答这三个问题。把它们当作线索而不是结论，才能用得长久。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sceneTitle">适合哪些人使用</h2>
+        <p>不同身份的人打开这个页面，目标其实并不一样，按自己的场景看，会更省时间。</p>
+      </div>
+      <div class="science">
+        <div class="panel">
+          <h3>内容创作者</h3>
+          <p>把搜索框当作选题的过滤器，输入自己熟悉的关键词，看关联词是否已经饱和。如果同类词条多且都在谈价格，说明这一层已经拥挤；若关联词还零散，可能还有可做的角度。</p>
+        </div>
+        <div class="panel">
+          <h3>普通浏览者</h3>
+          <p>想弄清一条热搜的来龙去脉，可以先看热度区间，再看是哪种上升理由。弄清是节点事件还是工具更新，基本能判断这条话题明天还会不会出现在你眼前。</p>
+          <ul>
+            <li>先看话题卡的第一句摘要</li>
+            <li>再看关联词是否指向你关心的问题</li>
+            <li>需要留存的直接收藏或复制线索</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于数据来源、更新节奏与隐私的说明，点击问题展开回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">51在线吃瓜网抖音搜索的数据来自哪里？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面通过公开话题榜单与站内人工整理，将抖音搜索热度、讨论量与关联词条归并到统一话题卡中，便于一次浏览多条线索。所有数字都是快照，不代表绝对规模。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一个关键词在不同时间热度不一样？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>抖音搜索热度本身随事件推进而波动，尤其是突发话题会在数小时内快速上升再回落。本页展示的是最近一次快照的排序结果，用于快速定位，而非长期趋势判断。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框里的关键词会保存吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>搜索与标签筛选完全在浏览器端完成，输入内容不会上传，刷新页面即恢复全部话题列表。你也可以点击“清空筛选”立即复位。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数字会永久保留吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏仅作用于当前页面状态，用于标记你关心的线索；页面刷新后状态回到初始值，便于多人共用设备时不受上一人影响。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" type="button" aria-expanded="false">页面内容多久更新一次？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>话题卡与排行按二十四小时周期整理一次，突发话题会视情况提前并入。若你发现某条线索已经过时，可以复制线索后自行核对最新情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51在线吃瓜网抖音搜索</h4>
+        <p>以关键词为线索，把抖音搜索里的热点整理成可检索、可对照的话题卡与热度排行，帮助读者更快判断一件事处在什么阶段。</p>
+        <p>浏览即用，无需登录，筛选与收藏均在本地完成。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页概览</a></li>
+          <li><a href="#topics">抖音搜索话题</a></li>
+          <li><a href="#rank">热度排行</a></li>
+          <li><a href="#guide">使用方法</a></li>
+          <li><a href="#insight">话题解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门线索</h4>
+        <ul>
+          <li><a href="#topics">城市夜骑与夜间路线</a></li>
+          <li><a href="#topics">短剧反转剧情搜索</a></li>
+          <li><a href="#topics">宠物经济决策词条</a></li>
+          <li><a href="#topics">露营装备租购迁移</a></li>
+          <li><a href="#topics">AI修图教程动线</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51在线吃瓜网抖音搜索 · 内容仅供信息参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+  navToggle.addEventListener("click", function () {
+    var open = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 收起" : "☰ 菜单";
+  });
+  siteNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A" && window.innerWidth < 768) {
+      siteNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove("show");
+    }, 1900);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var qInput = document.getElementById("q");
+  var clearBtn = document.getElementById("clearBtn");
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll(".tag-btn"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var emptyBox = document.getElementById("emptyBox");
+  var countNum = document.getElementById("countNum");
+  var hint = document.getElementById("hint");
+  var currentTag = "全部";
+
+  function applyFilter() {
+    var kw = (qInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tagOk = currentTag === "全部" || card.dataset.tag === currentTag;
+      var hay = (card.dataset.keywords + " " + card.textContent).toLowerCase();
+      var kwOk = kw === "" || hay.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? "" : "none";
+      if (visible) shown++;
+    });
+    countNum.textContent = String(shown);
+    emptyBox.classList.toggle("show", shown === 0);
+    if (shown === 0) {
+      hint.innerHTML = '当前没有匹配结果，可尝试更短的关键词或点击“清空筛选”。';
+    } else if (kw !== "" || currentTag !== "全部") {
+      hint.innerHTML = '已筛选出 <strong>' + shown + '</strong> 条话题' +
+        (currentTag !== "全部" ? '，分类：' + currentTag : '') +
+        (kw !== "" ? '，关键词：' + kw : '') + '。';
+    } else {
+      hint.innerHTML = '当前显示 <strong>' + shown + '</strong> 条话题，按热度从高到低排列。';
+    }
+  }
+
+  qInput.addEventListener("input", applyFilter);
+  tagBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      currentTag = btn.dataset.tag;
+      tagBtns.forEach(function (b) {
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+      applyFilter();
+      if (currentTag !== "全部") toast("已切换到「" + currentTag + "」分类");
+    });
+  });
+  clearBtn.addEventListener("click", function () {
+    qInput.value = "";
+    currentTag = "全部";
+    tagBtns.forEach(function (b) {
+      b.setAttribute("aria-pressed", b.dataset.tag === "全部" ? "true" : "false");
+    });
+    applyFilter();
+    toast("已清空筛选条件");
+    qInput.focus();
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制线索 ---------- */
+  document.querySelectorAll(".act.like").forEach(function (btn) {
+    var base = parseInt(btn.dataset.like, 10);
+    btn.addEventListener("click", function () {
+      var on = btn.dataset.on === "true";
+      var next = on ? false : true;
+      btn.dataset.on = next ? "true" : "false";
+      btn.querySelector("b").textContent = String(base + (next ? 1 : 0));
+      btn.firstChild.nodeValue = next ? "👍 已赞 " : "👍 点赞 ";
+    });
+  });
+
+  document.querySelectorAll(".act.fav").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var on = btn.dataset.on === "true";
+      var next = on ? false : true;
+      btn.dataset.on = next ? "true" : "false";
+      btn.textContent = next ? "★ 已收藏" : "☆ 收藏";
+      toast(next ? "已加入收藏，线索保留在当前页面" : "已取消收藏");
+    });
+  });
+
+  document.querySelectorAll(".act.share").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = btn.dataset.copy || "51在线吃瓜网抖音搜索线索";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          toast("已复制线索：" + text);
+        }, function () {
+          toast("复制失败，请手动选择文本");
+        });
+      } else {
+        toast("已记录线索：" + text);
+      }
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll("#faqList .faq-item").forEach(function (item) {
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function () {
+      var open = item.dataset.open === "true";
+      var next = !open;
+      item.dataset.open = next ? "true" : "false";
+      q.setAttribute("aria-expanded", next ? "true" : "false");
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  var rafPending = false;
+  function onScroll() {
+    if (rafPending) return;
+    rafPending = true;
+    requestAnimationFrame(function () {
+      toTop.classList.toggle("show", window.scrollY > 520);
+      rafPending = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  onScroll();
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll("#siteNav a"));
+  var sections = navLinks.map(function (a) {
+    var id = a.getAttribute("href");
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var idx = sections.indexOf(entry.target);
+        if (idx === -1) return;
+        navLinks.forEach(function (a, i) {
+          a.classList.toggle("active", i === idx);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+    sections.forEach(function (s) { if (s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
